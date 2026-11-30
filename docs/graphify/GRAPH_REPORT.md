@@ -1,4 +1,4 @@
-# Graph Report - rust_repository  (2026-11-23)
+# Graph Report - rust_repository  (2026-11-30)
 
 ## Corpus Check
 - Corpus is ~12,533 words - fits in a single context window. You may not need a graph.
